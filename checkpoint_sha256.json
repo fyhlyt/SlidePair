@@ -1,0 +1,38 @@
+{
+  "GVLM_18": {
+    "screener": "7213d9f7f0a4fad1b8c1da19a14630ed872af7718dedc9d1f7b4897e987b5669",
+    "expert": "a6d410620bd0d42c47392e09ea35dfc287c7eef1f47408fb706d83ce7be3eccc",
+    "post_screen": "91fa443e7e7278ab875e73afd1d76e5727cff63e1d8e91e1e5246cd90de1dc28",
+    "pair_expert": "9f425243c7f4e55472039f19919ec6b06ce7c1139421ea7c4116fe14eeb49d30"
+  },
+  "GVLM_42": {
+    "screener": "f03405cec61c2ac6496d0afd623838370067afb5294f25e8f2b132e9bfaee9ef",
+    "expert": "c1b7d9fa315ecb252d200c1d593fdeb13fb7f1132d9d4e2386c8c7b356d09874",
+    "post_screen": "ebebf391b62e1fee5be084b1609be57e37f61fb674fa22a158bc230f65d92bb2",
+    "pair_expert": "c121618a473628dcb62905cdbc901c05ff65679cf0c48ced9a479aed495e090d"
+  },
+  "GVLM_2026": {
+    "screener": "f8eaf58bac4995ae5915cd40a69fb028e9f8de4774d6adcc28dd7a84bca3092b",
+    "expert": "7c7fc212ebb892642ed725ab2df4eb13863b0918e8758d2c15a08544db499244",
+    "post_screen": "2192e12265c6b34a893fcf3b2d23b4efd56b5eb3c5114798ae0626aae647e378",
+    "pair_expert": "8c62907a6b4f858654445958e3be5c75b8b86688881fb603312bf3f1b55dfda7"
+  },
+  "HHDL_18": {
+    "screener": "af11024556c9158215a6dd5baef2e84efff563f1a18b7a123f4aa3f5cbe2d44c",
+    "expert": "1e9c678dbf293da384d5ae49cfe4991dfb8b129010a465126b5c7e7bbff15664",
+    "post_screen": "123facd0ba133bd74697439cff209fd6b707c1dba9497219877c10d1bd5cfb2d",
+    "pair_expert": "3ac18748add6df3284dbfab6e4c861d9eac363ca61ba5eed1f5250fc99f19139"
+  },
+  "HHDL_42": {
+    "screener": "66209b1944531e3d4e0d14b062401053120f21673cd5e9d5745aee1c8be47b28",
+    "expert": "3445adec986f9d6e0ae7ff1739c4bf3e2f8b8db983c0d663c6cf74b1a3c0272e",
+    "post_screen": "ed9bce6f2c0f306ab0a074e32f00a46ac411cc67df6a8babc14512e4923b0129",
+    "pair_expert": "05d4ced2c9461c6247a0f95a610aeb9008c4d060cece487f39e2fb960a1b9b22"
+  },
+  "HHDL_2026": {
+    "screener": "c61c5c47fd57b04e0403fafde470c5fd542e3f5b84a7d8c4e36cdf4fc452e889",
+    "expert": "746331057911f1d493377f21419f4a2f8a3f5454ea7740ae6f7bf92d2743d441",
+    "post_screen": "f3a7c88351784808e6d22d29d8e87d604c9a8240a5744c2fc4798b91de23fe6e",
+    "pair_expert": "081107b3894ca0d134acd78a03a3df7fe0d84884262ee18129b8096f0cf953a0"
+  }
+}

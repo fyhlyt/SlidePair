@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite this software and the specific archived version used in your research."
+type: software
+title: "SlidePair: Allocating Pre-Event Imagery Under a Fixed Compute Budget for Landslide Mapping"
+authors:
+  - family-names: Fu
+    given-names: Yan-Hao
+    affiliation: Beijing Jiaotong University
+  - family-names: Li
+    given-names: Weihua
+    affiliation: Beijing Jiaotong University
+abstract: "SlidePair screens paired pre- and post-event imagery, ranks tiles by predictive entropy within each event and applies a post-event segmentation expert to selected tiles under a fixed compute budget."
+keywords:
+  - landslide mapping
+  - remote sensing
+  - change detection
+  - selective inference

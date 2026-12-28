@@ -1,0 +1,12 @@
+{
+  "seed": 2026,
+  "physical_batch": 16,
+  "effective_batch": 16,
+  "workers": 2,
+  "max_steps": 6000,
+  "eval_every": 300,
+  "lr": 0.0003,
+  "architecture": "student_supervised",
+  "name": "HHDL_2026_screener",
+  "dataset": "HHDL"
+}
